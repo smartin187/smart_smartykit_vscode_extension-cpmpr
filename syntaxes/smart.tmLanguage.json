@@ -200,7 +200,7 @@
             "patterns": [
                 {
                     "name": "invalid.illegal.string.smart",
-                    "match": "(''|'([^'\\\\]|\\\\.){2,}'|'([^'\\\\]|\\\\.)*$|\"([^\"\\\\]|\\\\.)*$)"
+                    "match": "(''|'([^'\\\\]|\\\\.){2,}'|'([^'\\\\]|\\\\.)*$)"
                 },
                 {
                     "name": "string.quoted.double.f.smart",
