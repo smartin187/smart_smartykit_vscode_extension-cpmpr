@@ -236,7 +236,7 @@
                 {
                     "name": "string.quoted.double.smart",
                     "begin": "\"",
-                    "end": "(\"|\\n)",
+                    "end": "\"",
                     "endCaptures": {
                         "1": {"name": "meta.string-close.smart"}
                     },
