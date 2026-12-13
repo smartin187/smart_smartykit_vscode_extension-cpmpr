@@ -132,7 +132,7 @@
     "compiletime": {
         "prefix": "compiletime",
         "body": "compiletime ${1}",
-        "description": "compiletime keyword. Set after `debug`, `define`, `realloc`, `log`."
+        "description": "compiletime keyword. Set after `debug`, `define`, `realloc`, `log`, `checkversion`, `advanced min`, `advanced max`."
     },
     "compiletime-debug": {
         "prefix": "compiletime debug",
@@ -153,6 +153,21 @@
         "prefix": "compiletime log",
         "body": "compiletime log \"${1}\";",
         "description": "compiletime log keyword. Print a message on log of compiller."
+    },
+    "compiletime-checkversion": {
+        "prefix": "compiletime checkversion",
+        "body": "compiletime checkversion ${1};",
+        "description": "compiletime checkversion keyword. Check the version of the compiler. If the version is not good, show an error to the user."
+    },
+    "compiletime-advanced-min": {
+        "prefix": "compiletime advanced min",
+        "body": "compiletime advanced min ${1};",
+        "description": "compiletime advanced min keyword. Show an error if the advanced value length is less than the value."
+    },
+    "compiletime-advanced-max": {
+        "prefix": "compiletime advanced max",
+        "body": "compiletime advanced max ${1};",
+        "description": "compiletime advanced max keyword. Show an error if the advanced value length is greater than the value."
     },
     "shebang": {
         "prefix": "!/usr/bin/smart_emulator",

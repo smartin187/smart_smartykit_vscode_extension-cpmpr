@@ -187,7 +187,7 @@
         "keywords": {
             "patterns": [{
                 "name": "keyword.control.smart",
-                "match": "\\b(def|return|import|from|if|else|elif|while|break|continue|error|compiletime\\s+define|compiletime\\s+realloc|compiletime\\s+log|compiletime\\s+debug|compiletime|for|in|try|except|thread\\s+nostack|thread\\s+stack|thread)\\b"
+                "match": "\\b(def|return|import|from|if|else|elif|while|break|continue|error|compiletime\\s+define|compiletime\\s+realloc|compiletime\\s+log|compiletime\\s+debug|compiletime\\s+checkversion|compiletime\\s+advanced\\s+min|compiletime\\s+advanced\\s+max|compiletime\\s+advanced|compiletime|for|in|try|except|thread\\s+nostack|thread\\s+stack|thread)\\b"
             }]
         },
         "builtins": {
