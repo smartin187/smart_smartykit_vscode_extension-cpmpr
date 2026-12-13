@@ -193,6 +193,10 @@
         "prefix": "thread stack",
         "body": "thread stack {;\n    ${1}\n}",
         "description": "Open a thread with shared stack."
+    },
+    "ADVANCED_LEN": {
+        "prefix": "ADVANCED_LEN",
+        "body": "ADVANCED_LEN",
+        "description": "Get the length of the advanced value."
     }
-
 }

@@ -48,6 +48,9 @@
         },
         {
             "include": "#importStatement"
+        },
+        {
+            "include": "#builtInConstants"
         }
     ],
     "repository": {
@@ -81,7 +84,8 @@
                     {"include": "#variables"},
                     {"include": "#booleans"},
                     {"include": "#keywords"},
-                    {"include": "#builtins"}
+                    {"include": "#builtins"},
+                    {"include": "#builtInConstants"}
                 ]
             }]
         },
@@ -103,7 +107,8 @@
                     {"include": "#variables"},
                     {"include": "#booleans"},
                     {"include": "#keywords"},
-                    {"include": "#builtins"}
+                    {"include": "#builtins"},
+                    {"include": "#builtInConstants"}
                 ]
             }]
         },
@@ -228,7 +233,8 @@
                             "patterns": [
                                 {"include": "#variables"},
                                 {"include": "#functionCall"},
-                                {"include": "#numbers"}
+                                {"include": "#numbers"},
+                                {"include": "#builtInConstants"}
                             ]
                         }
                     ]
@@ -279,6 +285,12 @@
                     }
                 }
             ]
+        },
+        "builtInConstants": {
+            "patterns": [{
+                "name": "constant.language.smart",
+                "match": "\\bADVANCED_LEN\\b"
+            }]
         }
     },
     "scopeName": "source.smart"
