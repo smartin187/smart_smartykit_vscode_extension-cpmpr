@@ -199,19 +199,8 @@
         "strings": {
             "patterns": [
                 {
-                    "name": "meta.import.smart",
-                    "match": "\\b(import|from)\\b\\s+\"[^\"]*\"(?:\\s+from\\s+\"[^\"]*\")?",
-                    "captures": {
-                        "1": { "name": "keyword.control.smart" },
-                        "2": { "name": "punctuation.definition.string.begin.smart" },
-                        "3": { "name": "string.quoted.double.smart" },
-                        "4": { "name": "punctuation.definition.string.end.smart" }
-                    }
-
-                },
-                {
                     "name": "invalid.illegal.string.smart",
-                    "match": "(''|'([^'\\\\]|\\\\.){2,}'|'([^'\\\\]|\\\\.)*[a-z]([^'\\\\]|\\\\.)*'|'([^'\\\\]|\\\\.)*$|\"([^\"\\\\]|\\\\.){22,}\"|\"([^\"\\\\]|\\\\.)*[a-z]([^\"\\\\]|\\\\.)*\"|\"([^\"\\\\]|\\\\.)*$)"
+                    "match": "(''|'([^'\\\\]|\\\\.){2,}'|'([^'\\\\]|\\\\.)*$|\"([^\"\\\\]|\\\\.)*$)"
                 },
                 {
                     "name": "string.quoted.double.f.smart",
